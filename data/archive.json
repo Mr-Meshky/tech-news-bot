@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "How AI accounting startup Rillet raised $100M and became a unicorn in 48 hours",
-      "url": "https://techcrunch.com/2026/08/21/how-ai-accounting-startup-rillet-raised-100m-and-became-a-unicorn-in-48-hours/",
-      "source": "TechCrunch",
-      "category": "startup",
-      "postedAt": "2026-08-24T06:32:54.583Z"
-    },
-    {
       "title": "TechCrunch Mobility: The custom chip driving Waymo’s robotaxi ambitions",
       "url": "https://techcrunch.com/2026/08/23/techcrunch-mobility-the-custom-chip-driving-waymos-robotaxi-ambitions/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "The Verge",
       "category": "mobile",
       "postedAt": "2026-11-28T15:10:12.967Z"
+    },
+    {
+      "title": "GTA VI developers vote against unionization",
+      "url": "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb",
+      "source": "The Verge",
+      "category": "game",
+      "postedAt": "2026-11-28T23:25:55.525Z"
     }
   ],
-  "lastUpdated": "2026-11-28T15:10:12.968Z"
+  "lastUpdated": "2026-11-28T23:25:55.526Z"
 }
