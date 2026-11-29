@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Uber faces fine of nearly $1B over automated driver suspensions",
-      "url": "https://techcrunch.com/2026/08/23/uber-faces-fine-of-nearly-1b-over-automated-driver-suspensions/",
-      "source": "TechCrunch",
-      "category": "security",
-      "postedAt": "2026-08-24T12:21:47.640Z"
-    },
-    {
       "title": "GTA VI: all the news on Rockstar’s next entry in the Grand Theft Auto series",
       "url": "https://www.theverge.com/23987993/gta-6-news-trailers-rockstar-games",
       "source": "The Verge",
@@ -2099,7 +2092,14 @@
       "source": "Ars Technica",
       "category": "web",
       "postedAt": "2026-11-29T05:59:27.866Z"
+    },
+    {
+      "title": "What's going on with the Riemann hypothesis?",
+      "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
+      "source": "Ars Technica",
+      "category": "science",
+      "postedAt": "2026-11-29T15:26:18.751Z"
     }
   ],
-  "lastUpdated": "2026-11-29T05:59:27.867Z"
+  "lastUpdated": "2026-11-29T15:26:18.753Z"
 }
