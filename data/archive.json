@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "GTA VI: all the news on Rockstar’s next entry in the Grand Theft Auto series",
-      "url": "https://www.theverge.com/23987993/gta-6-news-trailers-rockstar-games",
-      "source": "The Verge",
-      "category": "game",
-      "postedAt": "2026-08-24T15:27:49.099Z"
-    },
-    {
       "title": "As demand for Meta AI glasses explodes, it’s harder to avoid creepy recordings",
       "url": "https://arstechnica.com/tech-policy/2026/08/meta-ai-glasses-may-get-creepier-and-apps-that-detect-them-arent-perfect/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "Ars Technica",
       "category": "science",
       "postedAt": "2026-11-29T15:26:18.751Z"
+    },
+    {
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-11-29T23:45:54.862Z"
     }
   ],
-  "lastUpdated": "2026-11-29T15:26:18.753Z"
+  "lastUpdated": "2026-11-29T23:45:54.864Z"
 }
