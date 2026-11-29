@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "TechCrunch Mobility: The custom chip driving Waymo’s robotaxi ambitions",
-      "url": "https://techcrunch.com/2026/08/23/techcrunch-mobility-the-custom-chip-driving-waymos-robotaxi-ambitions/",
-      "source": "TechCrunch",
-      "category": "mobile",
-      "postedAt": "2026-08-24T09:34:45.086Z"
-    },
-    {
       "title": "Uber faces fine of nearly $1B over automated driver suspensions",
       "url": "https://techcrunch.com/2026/08/23/uber-faces-fine-of-nearly-1b-over-automated-driver-suspensions/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "The Verge",
       "category": "game",
       "postedAt": "2026-11-28T23:25:55.525Z"
+    },
+    {
+      "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
+      "url": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
+      "source": "Ars Technica",
+      "category": "web",
+      "postedAt": "2026-11-29T05:59:27.866Z"
     }
   ],
-  "lastUpdated": "2026-11-28T23:25:55.526Z"
+  "lastUpdated": "2026-11-29T05:59:27.867Z"
 }
