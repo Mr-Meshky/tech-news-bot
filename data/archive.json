@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Hister – A private, full content search index that you control",
-      "url": "https://hister.org/",
-      "source": "Hacker News",
-      "category": "web",
-      "postedAt": "2026-08-24T21:17:42.759Z"
-    },
-    {
       "title": "MS Paint and Photos inivisibly watermark even locally generated output with GUID",
       "url": "https://xusheng.dev/posts/reversing/mspaint_invisible_watermark/main/",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-11-30T06:41:30.913Z"
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "category": "startup",
+      "postedAt": "2026-11-30T22:02:06.000Z"
     }
   ],
-  "lastUpdated": "2026-11-30T06:41:30.914Z"
+  "lastUpdated": "2026-11-30T22:02:06.002Z"
 }
