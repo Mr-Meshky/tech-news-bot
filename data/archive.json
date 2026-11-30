@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "As demand for Meta AI glasses explodes, it’s harder to avoid creepy recordings",
-      "url": "https://arstechnica.com/tech-policy/2026/08/meta-ai-glasses-may-get-creepier-and-apps-that-detect-them-arent-perfect/",
-      "source": "Ars Technica",
-      "category": "gadgets",
-      "postedAt": "2026-08-24T18:21:40.386Z"
-    },
-    {
       "title": "Hister – A private, full content search index that you control",
       "url": "https://hister.org/",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-11-29T23:45:54.862Z"
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-11-30T06:41:30.913Z"
     }
   ],
-  "lastUpdated": "2026-11-29T23:45:54.864Z"
+  "lastUpdated": "2026-11-30T06:41:30.914Z"
 }
