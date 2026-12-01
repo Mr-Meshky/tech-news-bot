@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "MS Paint and Photos inivisibly watermark even locally generated output with GUID",
-      "url": "https://xusheng.dev/posts/reversing/mspaint_invisible_watermark/main/",
-      "source": "Hacker News",
-      "category": "security",
-      "postedAt": "2026-08-25T00:35:17.995Z"
-    },
-    {
       "title": "Coding expertise is going to collapse from AI reliance",
       "url": "https://larsfaye.com/articles/ai-coding-will-prevent-expertise",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "The Verge",
       "category": "startup",
       "postedAt": "2026-11-30T22:02:06.000Z"
+    },
+    {
+      "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
+      "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
+      "source": "Ars Technica",
+      "category": "startup",
+      "postedAt": "2026-12-01T14:43:48.340Z"
     }
   ],
-  "lastUpdated": "2026-11-30T22:02:06.002Z"
+  "lastUpdated": "2026-12-01T14:43:48.341Z"
 }
