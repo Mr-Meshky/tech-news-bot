@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Coding expertise is going to collapse from AI reliance",
-      "url": "https://larsfaye.com/articles/ai-coding-will-prevent-expertise",
-      "source": "Hacker News",
-      "category": "ai",
-      "postedAt": "2026-08-25T03:37:58.470Z"
-    },
-    {
       "title": "Nvidia senior manager linked to Supermicro scheme smuggling AI servers to China",
       "url": "https://arstechnica.com/tech-policy/2026/08/nvidia-senior-manager-linked-to-supermicro-scheme-smuggling-ai-servers-to-china/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "Ars Technica",
       "category": "startup",
       "postedAt": "2026-12-01T14:43:48.340Z"
+    },
+    {
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "source": "Hacker News",
+      "category": "security",
+      "postedAt": "2026-12-02T12:55:39.340Z"
     }
   ],
-  "lastUpdated": "2026-12-01T14:43:48.341Z"
+  "lastUpdated": "2026-12-02T12:55:39.341Z"
 }
