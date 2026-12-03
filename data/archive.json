@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nvidia senior manager linked to Supermicro scheme smuggling AI servers to China",
-      "url": "https://arstechnica.com/tech-policy/2026/08/nvidia-senior-manager-linked-to-supermicro-scheme-smuggling-ai-servers-to-china/",
-      "source": "Ars Technica",
-      "category": "security",
-      "postedAt": "2026-08-25T06:23:43.637Z"
-    },
-    {
       "title": "Alabama launches investigation into OpenAI’s hack of Hugging Face",
       "url": "https://techcrunch.com/2026/08/24/alabama-launches-investigation-into-openais-hack-of-hugging-face/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "security",
       "postedAt": "2026-12-02T12:55:39.340Z"
+    },
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "Hacker News",
+      "category": "security",
+      "postedAt": "2026-12-03T17:02:45.781Z"
     }
   ],
-  "lastUpdated": "2026-12-02T12:55:39.341Z"
+  "lastUpdated": "2026-12-03T17:02:45.782Z"
 }
