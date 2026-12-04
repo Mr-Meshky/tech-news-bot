@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "OpenAI is building AI agents for everything. Will everyone use them?",
-      "url": "https://techcrunch.com/2026/08/24/openai-is-building-an-ai-agent-for-everything-will-everyone-use-them/",
-      "source": "TechCrunch",
-      "category": "ai",
-      "postedAt": "2026-08-25T12:22:35.417Z"
-    },
-    {
       "title": "Xiaomi: New CPU matches Apple cores single threaded, much faster multithreaded",
       "url": "https://twitter.com/lemire/status/2091894299289874926",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-12-04T09:31:31.106Z"
+    },
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "Hacker News",
+      "category": "web",
+      "postedAt": "2026-12-04T20:24:56.480Z"
     }
   ],
-  "lastUpdated": "2026-12-04T09:31:31.108Z"
+  "lastUpdated": "2026-12-04T20:24:56.481Z"
 }
