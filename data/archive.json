@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Alabama launches investigation into OpenAI’s hack of Hugging Face",
-      "url": "https://techcrunch.com/2026/08/24/alabama-launches-investigation-into-openais-hack-of-hugging-face/",
-      "source": "TechCrunch",
-      "category": "ai",
-      "postedAt": "2026-08-25T09:23:02.385Z"
-    },
-    {
       "title": "OpenAI is building AI agents for everything. Will everyone use them?",
       "url": "https://techcrunch.com/2026/08/24/openai-is-building-an-ai-agent-for-everything-will-everyone-use-them/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "security",
       "postedAt": "2026-12-03T17:02:45.781Z"
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-12-04T09:31:31.106Z"
     }
   ],
-  "lastUpdated": "2026-12-03T17:02:45.782Z"
+  "lastUpdated": "2026-12-04T09:31:31.108Z"
 }
