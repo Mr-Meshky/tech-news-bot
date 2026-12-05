@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "SeL4 security proofs now complete on AArch64",
-      "url": "https://proofcraft.systems/news-2026/#2026-08-21",
-      "source": "Hacker News",
-      "category": "programming",
-      "postedAt": "2026-08-25T18:21:13.733Z"
-    },
-    {
       "title": "AI is hitting entry-level jobs hardest, Stanford study finds",
       "url": "https://arstechnica.com/ai/2026/08/ai-is-hitting-entry-level-jobs-hardest-stanford-study-finds/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "Ars Technica",
       "category": "startup",
       "postedAt": "2026-12-05T02:46:59.747Z"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "category": "ai",
+      "postedAt": "2026-12-05T11:34:17.361Z"
     }
   ],
-  "lastUpdated": "2026-12-05T02:46:59.748Z"
+  "lastUpdated": "2026-12-05T11:34:17.362Z"
 }
