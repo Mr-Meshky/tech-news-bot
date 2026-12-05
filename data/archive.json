@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Xiaomi: New CPU matches Apple cores single threaded, much faster multithreaded",
-      "url": "https://twitter.com/lemire/status/2091894299289874926",
-      "source": "Hacker News",
-      "category": "mobile",
-      "postedAt": "2026-08-25T15:31:35.046Z"
-    },
-    {
       "title": "SeL4 security proofs now complete on AArch64",
       "url": "https://proofcraft.systems/news-2026/#2026-08-21",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "web",
       "postedAt": "2026-12-04T20:24:56.480Z"
+    },
+    {
+      "title": "Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets",
+      "url": "https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/",
+      "source": "Ars Technica",
+      "category": "startup",
+      "postedAt": "2026-12-05T02:46:59.747Z"
     }
   ],
-  "lastUpdated": "2026-12-04T20:24:56.481Z"
+  "lastUpdated": "2026-12-05T02:46:59.748Z"
 }
