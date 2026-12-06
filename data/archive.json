@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Apple debuts its ‘most powerful chip ever’ in M5 Ultra and M6",
-      "url": "https://techcrunch.com/2026/08/25/apple-debuts-its-most-powerful-chip-ever-in-m5-ultra-and-m6/",
-      "source": "TechCrunch",
-      "category": "gadgets",
-      "postedAt": "2026-08-26T03:42:42.656Z"
-    },
-    {
       "title": "WhatsApp tightens account security with stronger two-step verification and more",
       "url": "https://techcrunch.com/2026/08/25/whatsapp-tightens-account-security-with-stronger-two-step-verification-and-more/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "mobile",
       "postedAt": "2026-12-06T02:06:06.584Z"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-12-06T11:28:37.148Z"
     }
   ],
-  "lastUpdated": "2026-12-06T02:06:06.586Z"
+  "lastUpdated": "2026-12-06T11:28:37.150Z"
 }
