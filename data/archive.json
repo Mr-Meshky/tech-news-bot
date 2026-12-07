@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Stability AI, maker of image generator Stable Diffusion, raises $76 million in fresh funding",
-      "url": "https://techcrunch.com/2026/08/25/stability-ai-maker-of-image-generator-stable-diffusion-raises-76-million-in-fresh-funding/",
-      "source": "TechCrunch",
-      "category": "startup",
-      "postedAt": "2026-08-26T12:24:55.954Z"
-    },
-    {
       "title": "X sends cease-and-desist to open source project Nitter over alleged scraping",
       "url": "https://techcrunch.com/2026/08/25/x-sends-cease-and-desist-to-open-source-project-nitter-over-alleged-scraping/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-12-07T02:17:52.320Z"
+    },
+    {
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica",
+      "category": "web",
+      "postedAt": "2026-12-07T12:47:41.935Z"
     }
   ],
-  "lastUpdated": "2026-12-07T02:17:52.322Z"
+  "lastUpdated": "2026-12-07T12:47:41.936Z"
 }
