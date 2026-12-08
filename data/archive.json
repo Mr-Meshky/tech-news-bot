@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nothing OS 5.0 brings a new Glyph Interface app and a more customizable homescreen",
-      "url": "https://www.theverge.com/gadgets/984430/nothing-os-5-launch-android-17",
-      "source": "The Verge",
-      "category": "mobile",
-      "postedAt": "2026-08-26T19:29:25.798Z"
-    },
-    {
       "title": "Trump is upping the price of Big Tech’s favorite visa",
       "url": "https://www.theverge.com/policy/984723/trump-h1b-fee-asylum-legal-immigration",
       "source": "The Verge",
@@ -2099,7 +2092,14 @@
       "source": "TechCrunch",
       "category": "other",
       "postedAt": "2026-12-08T04:01:13.857Z"
+    },
+    {
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-12-08T17:47:43.720Z"
     }
   ],
-  "lastUpdated": "2026-12-08T04:01:13.858Z"
+  "lastUpdated": "2026-12-08T17:47:43.721Z"
 }
