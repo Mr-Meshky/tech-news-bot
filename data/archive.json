@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nvidia agrees to acquire Hugging Face for $13B",
-      "url": "https://www.businessinsider.com/nvidia-in-talks-to-buy-hugging-face-13-billion-dollars-2026-8",
-      "source": "Hacker News",
-      "category": "ai",
-      "postedAt": "2026-08-27T13:16:32.964Z"
-    },
-    {
       "title": "OpenAI’s rogue AI model incident was worse than we thought",
       "url": "https://www.theverge.com/ai-artificial-intelligence/985385/openais-rogue-ai-model-hugging-face-cybersecurity-incident-reports-metr",
       "source": "The Verge",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "security",
       "postedAt": "2026-12-09T03:20:17.947Z"
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "Hacker News",
+      "category": "security",
+      "postedAt": "2026-12-09T20:06:12.008Z"
     }
   ],
-  "lastUpdated": "2026-12-09T03:20:17.948Z"
+  "lastUpdated": "2026-12-09T20:06:12.010Z"
 }
