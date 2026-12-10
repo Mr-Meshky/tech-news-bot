@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "OpenAI’s rogue AI model incident was worse than we thought",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/985385/openais-rogue-ai-model-hugging-face-cybersecurity-incident-reports-metr",
-      "source": "The Verge",
-      "category": "security",
-      "postedAt": "2026-08-28T00:08:10.300Z"
-    },
-    {
       "title": "Meta settles states' child-safety claims for $18B; Florida rejects deal as \"peanuts\"",
       "url": "https://arstechnica.com/tech-policy/2026/08/meta-settles-states-child-safety-claims-for-18b-florida-rejects-deal-as-peanuts/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "security",
       "postedAt": "2026-12-09T20:06:12.008Z"
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "source": "Hacker News",
+      "category": "security",
+      "postedAt": "2026-12-10T09:13:45.286Z"
     }
   ],
-  "lastUpdated": "2026-12-09T20:06:12.010Z"
+  "lastUpdated": "2026-12-10T09:13:45.287Z"
 }
