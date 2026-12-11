@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Meta settles states' child-safety claims for $18B; Florida rejects deal as \"peanuts\"",
-      "url": "https://arstechnica.com/tech-policy/2026/08/meta-settles-states-child-safety-claims-for-18b-florida-rejects-deal-as-peanuts/",
-      "source": "Ars Technica",
-      "category": "web",
-      "postedAt": "2026-08-28T14:39:30.775Z"
-    },
-    {
       "title": "Amazon just tripled its order of Nvidia chips over ‘surging demand’",
       "url": "https://techcrunch.com/2026/08/26/amazon-just-tripled-its-order-of-nvidia-chips-over-surging-demand/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "security",
       "postedAt": "2026-12-10T09:13:45.286Z"
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch",
+      "category": "ai",
+      "postedAt": "2026-12-11T05:25:54.826Z"
     }
   ],
-  "lastUpdated": "2026-12-10T09:13:45.287Z"
+  "lastUpdated": "2026-12-11T05:25:54.828Z"
 }
