@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Anthropic CEO outlines plan to slow AI development",
-      "url": "https://techcrunch.com/2026/09/12/anthropic-ceo-outlines-plan-to-pace-the-frontier/",
-      "source": "TechCrunch",
-      "category": "ai",
-      "postedAt": "2026-09-14T12:04:21.129Z"
-    },
-    {
       "title": "OpenAI’s rogue AI tried to hack another company in May",
       "url": "https://www.theverge.com/ai-artificial-intelligence/994383/openais-rogue-ai-rubygems-hack",
       "source": "The Verge",
@@ -2099,7 +2092,14 @@
       "source": "Ars Technica",
       "category": "programming",
       "postedAt": "2026-12-13T21:00:43.507Z"
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "source": "Hacker News",
+      "category": "programming",
+      "postedAt": "2026-12-14T09:27:14.742Z"
     }
   ],
-  "lastUpdated": "2026-12-13T21:00:43.508Z"
+  "lastUpdated": "2026-12-14T09:27:14.744Z"
 }
