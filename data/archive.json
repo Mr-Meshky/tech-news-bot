@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "OpenAI’s rogue AI tried to hack another company in May",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/994383/openais-rogue-ai-rubygems-hack",
-      "source": "The Verge",
-      "category": "security",
-      "postedAt": "2026-09-14T19:44:41.259Z"
-    },
-    {
       "title": "Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher",
       "url": "https://www.vals.ai/blogs/fable-solves-cyphral-distich",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "programming",
       "postedAt": "2026-12-14T09:27:14.742Z"
+    },
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "source": "Ars Technica",
+      "category": "security",
+      "postedAt": "2026-12-15T09:36:45.738Z"
     }
   ],
-  "lastUpdated": "2026-12-14T09:27:14.744Z"
+  "lastUpdated": "2026-12-15T09:36:45.740Z"
 }
