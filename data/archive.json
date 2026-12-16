@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Apple’s new phones are here",
-      "url": "https://www.theverge.com/tech/994218/apple-iphone-18-pro-airpods-5-meta-muse-ai-sony-headphones",
-      "source": "The Verge",
-      "category": "mobile",
-      "postedAt": "2026-09-15T11:16:03.507Z"
-    },
-    {
       "title": "Automattic confirms Mullenweg has returned as CEO after attempted ouster by board",
       "url": "https://techcrunch.com/2026/09/12/automattic-confirms-mullenweg-has-returned-as-ceo-after-attempted-ouster-by-board/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "programming",
       "postedAt": "2026-12-16T16:47:11.948Z"
+    },
+    {
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "source": "Ars Technica",
+      "category": "security",
+      "postedAt": "2026-12-16T23:49:08.842Z"
     }
   ],
-  "lastUpdated": "2026-12-16T16:47:11.950Z"
+  "lastUpdated": "2026-12-16T23:49:08.844Z"
 }
