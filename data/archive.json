@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher",
-      "url": "https://www.vals.ai/blogs/fable-solves-cyphral-distich",
-      "source": "Hacker News",
-      "category": "programming",
-      "postedAt": "2026-09-14T23:42:28.117Z"
-    },
-    {
       "title": "Registration without a phone number on Signal will use zero-knowledge proofs",
       "url": "https://community.signalusers.org/t/registration-without-a-phone-number/2222?page=10",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Ars Technica",
       "category": "security",
       "postedAt": "2026-12-15T09:36:45.738Z"
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-12-16T05:38:42.562Z"
     }
   ],
-  "lastUpdated": "2026-12-15T09:36:45.740Z"
+  "lastUpdated": "2026-12-16T05:38:42.564Z"
 }
