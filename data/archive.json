@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Registration without a phone number on Signal will use zero-knowledge proofs",
-      "url": "https://community.signalusers.org/t/registration-without-a-phone-number/2222?page=10",
-      "source": "Hacker News",
-      "category": "security",
-      "postedAt": "2026-09-15T03:46:36.142Z"
-    },
-    {
       "title": "Apple’s new phones are here",
       "url": "https://www.theverge.com/tech/994218/apple-iphone-18-pro-airpods-5-meta-muse-ai-sony-headphones",
       "source": "The Verge",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-12-16T05:38:42.562Z"
+    },
+    {
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "source": "Hacker News",
+      "category": "programming",
+      "postedAt": "2026-12-16T16:47:11.948Z"
     }
   ],
-  "lastUpdated": "2026-12-16T05:38:42.564Z"
+  "lastUpdated": "2026-12-16T16:47:11.950Z"
 }
