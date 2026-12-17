@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "The 9 buzziest startups from Y Combinator’s latest Demo Day, according to VCs",
-      "url": "https://techcrunch.com/2026/09/13/the-9-buzziest-startups-from-y-combinators-latest-demo-day-according-to-vcs/",
-      "source": "TechCrunch",
-      "category": "startup",
-      "postedAt": "2026-09-15T20:56:10.327Z"
-    },
-    {
       "title": "I spent $4,000 on a robot dog from China",
       "url": "https://arstechnica.com/gadgets/2026/09/i-spent-4000-on-a-robot-dog-from-china/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "web",
       "postedAt": "2026-12-17T04:54:53.592Z"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "category": "startup",
+      "postedAt": "2026-12-17T12:31:20.769Z"
     }
   ],
-  "lastUpdated": "2026-12-17T04:54:53.593Z"
+  "lastUpdated": "2026-12-17T12:31:20.771Z"
 }
