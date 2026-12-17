@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "I spent $4,000 on a robot dog from China",
-      "url": "https://arstechnica.com/gadgets/2026/09/i-spent-4000-on-a-robot-dog-from-china/",
-      "source": "Ars Technica",
-      "category": "gadgets",
-      "postedAt": "2026-09-15T23:27:44.336Z"
-    },
-    {
       "title": "Gemini 3.8 Live and 3.8 Live Extended Thinking",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "TechCrunch",
       "category": "startup",
       "postedAt": "2026-12-17T12:31:20.769Z"
+    },
+    {
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "Hacker News",
+      "category": "programming",
+      "postedAt": "2026-12-17T19:33:30.706Z"
     }
   ],
-  "lastUpdated": "2026-12-17T12:31:20.771Z"
+  "lastUpdated": "2026-12-17T19:33:30.707Z"
 }
