@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "An update on Wayback Machine access",
-      "url": "https://blog.archive.org/2026/09/15/an-update-on-wayback-machine-access/",
-      "source": "Hacker News",
-      "category": "web",
-      "postedAt": "2026-09-16T20:57:32.116Z"
-    },
-    {
       "title": "Show HN: An e-ink frame that hears birds and draws them as 1800s illustrations",
       "url": "https://github.com/arnegiacomo/fugleramme",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "TechCrunch",
       "category": "startup",
       "postedAt": "2026-12-18T17:27:43.284Z"
+    },
+    {
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "source": "Hacker News",
+      "category": "other",
+      "postedAt": "2026-12-18T21:39:57.112Z"
     }
   ],
-  "lastUpdated": "2026-12-18T17:27:43.286Z"
+  "lastUpdated": "2026-12-18T21:39:57.114Z"
 }
