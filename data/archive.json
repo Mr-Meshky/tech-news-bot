@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "SpaceX will try to put Starship in orbit for the first time on September 22",
-      "url": "https://techcrunch.com/2026/09/15/spacex-will-try-to-put-starship-in-orbit-for-the-first-time-on-september-22/",
-      "source": "TechCrunch",
-      "category": "science",
-      "postedAt": "2026-09-16T10:58:00.858Z"
-    },
-    {
       "title": "We got admin access to Baseten's production GitHub in 25 minutes",
       "url": "https://www.strix.ai/blog/baseten-harbor-github-pat-takeover",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "security",
       "postedAt": "2026-12-18T00:15:34.001Z"
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "category": "ai",
+      "postedAt": "2026-12-18T09:13:14.133Z"
     }
   ],
-  "lastUpdated": "2026-12-18T00:15:34.002Z"
+  "lastUpdated": "2026-12-18T09:13:14.134Z"
 }
