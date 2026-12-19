@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Show HN: An e-ink frame that hears birds and draws them as 1800s illustrations",
-      "url": "https://github.com/arnegiacomo/fugleramme",
-      "source": "Hacker News",
-      "category": "gadgets",
-      "postedAt": "2026-09-16T23:36:09.188Z"
-    },
-    {
       "title": "Nvidia announces native GPU programming in Rust",
       "url": "https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "other",
       "postedAt": "2026-12-18T21:39:57.112Z"
+    },
+    {
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "source": "Ars Technica",
+      "category": "programming",
+      "postedAt": "2026-12-19T04:11:04.136Z"
     }
   ],
-  "lastUpdated": "2026-12-18T21:39:57.114Z"
+  "lastUpdated": "2026-12-19T04:11:04.137Z"
 }
