@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Training a 4B model to produce 81% faster query plans than Postgres",
-      "url": "https://rohanbansal.com/qorl",
-      "source": "Hacker News",
-      "category": "programming",
-      "postedAt": "2026-09-17T21:01:06.818Z"
-    },
-    {
       "title": "Google will now let any AI agent run your smart home",
       "url": "https://www.theverge.com/tech/996310/google-home-mcp-integration-agentic-ai-smart-home-price-release-date",
       "source": "The Verge",
@@ -2099,7 +2092,14 @@
       "source": "TechCrunch",
       "category": "ai",
       "postedAt": "2026-12-19T20:56:52.994Z"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-12-19T23:47:19.525Z"
     }
   ],
-  "lastUpdated": "2026-12-19T20:56:52.996Z"
+  "lastUpdated": "2026-12-19T23:47:19.526Z"
 }
