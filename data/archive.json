@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nvidia announces native GPU programming in Rust",
-      "url": "https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels/",
-      "source": "Hacker News",
-      "category": "programming",
-      "postedAt": "2026-09-17T03:51:12.240Z"
-    },
-    {
       "title": "Apple reportedly building server packed with M-series Ultra chips for AI",
       "url": "https://arstechnica.com/ai/2026/09/apple-reportedly-building-server-packed-with-m-series-ultra-chips-for-ai/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "Ars Technica",
       "category": "programming",
       "postedAt": "2026-12-19T04:11:04.136Z"
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "source": "Hacker News",
+      "category": "security",
+      "postedAt": "2026-12-19T11:35:51.404Z"
     }
   ],
-  "lastUpdated": "2026-12-19T04:11:04.137Z"
+  "lastUpdated": "2026-12-19T11:35:51.405Z"
 }
