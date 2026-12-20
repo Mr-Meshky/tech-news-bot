@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Google will now let any AI agent run your smart home",
-      "url": "https://www.theverge.com/tech/996310/google-home-mcp-integration-agentic-ai-smart-home-price-release-date",
-      "source": "The Verge",
-      "category": "ai",
-      "postedAt": "2026-09-18T03:35:15.807Z"
-    },
-    {
       "title": "SpaceX declares Starship ready for orbit, sets launch date next week",
       "url": "https://arstechnica.com/space/2026/09/spacex-sets-launch-date-for-first-starship-orbital-flight/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-12-19T23:47:19.525Z"
+    },
+    {
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "source": "Hacker News",
+      "category": "programming",
+      "postedAt": "2026-12-20T03:55:21.630Z"
     }
   ],
-  "lastUpdated": "2026-12-19T23:47:19.526Z"
+  "lastUpdated": "2026-12-20T03:55:21.632Z"
 }
