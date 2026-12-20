@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Researchers used Anthropic’s Claude to hack into OpenAI",
-      "url": "https://techcrunch.com/2026/09/18/researchers-used-anthropics-claude-to-hack-into-openai/",
-      "source": "TechCrunch",
-      "category": "security",
-      "postedAt": "2026-09-18T20:31:41.303Z"
-    },
-    {
       "title": "Microsoft exec called AI scraping ‘the largest theft of labor in human history,’ new unredacted filings reveal",
       "url": "https://techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history-new-unredacted-filings-reveal/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "TechCrunch",
       "category": "security",
       "postedAt": "2026-12-20T16:56:32.216Z"
+    },
+    {
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-12-20T21:10:49.091Z"
     }
   ],
-  "lastUpdated": "2026-12-20T16:56:32.218Z"
+  "lastUpdated": "2026-12-20T21:10:49.094Z"
 }
