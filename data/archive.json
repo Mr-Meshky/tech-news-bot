@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Microsoft exec called AI scraping the “largest theft of labor in human history”",
-      "url": "https://arstechnica.com/tech-policy/2026/09/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history/",
-      "source": "Ars Technica",
-      "category": "ai",
-      "postedAt": "2026-09-19T10:28:36.701Z"
-    },
-    {
       "title": "Dario Amodei and other AI leaders want to ‘Pace the Frontier’ but…how?",
       "url": "https://techcrunch.com/video/dario-amodei-and-other-ai-leaders-want-to-pace-the-frontier-buthow/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Ars Technica",
       "category": "security",
       "postedAt": "2026-12-21T14:27:46.464Z"
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-12-21T22:25:59.022Z"
     }
   ],
-  "lastUpdated": "2026-12-21T14:27:46.466Z"
+  "lastUpdated": "2026-12-21T22:25:59.024Z"
 }
