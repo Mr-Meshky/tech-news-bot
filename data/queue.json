@@ -1,15 +1,4 @@
 {
-  "posts": [
-    {
-      "body": "وزارت خارجه آمریکا مجبور شده یه سری از سیستم‌هاشو آفلاین کنه 😬\n\nماجرا از یه آسیب‌پذیری خیلی خطرناک روی ویندوز شروع شده که CVSS اون ۹.۸ از ۱۰ هست. این باگ به هکرها اجازه میده از راه دور و بدون نیاز به هیچ احراز هویتی، روی سرورهای IIS کد مخرب اجرا کنن.\n\nچند تا نکته مهم درباره این فاجعه:\n• مایکروسافت پچ رو داده ولی کرم‌های اینترنتی دارن به صورت خودکار سرورهای آسیب‌پذیر رو آلوده می‌کنن\n• نکته دردناک اینکه حتی بعد از پچ کردن هم ممکنه بدافزار قبلا روی سیستم مونده باشه\n• سازمان امنیت سایبری آمریکا سریع این باگ رو گذاشته تو لیست بهره‌برداری‌های فعال\n\nخلاصه اینکه پچ کردن پدیده قشنگیه ولی وقتی کرم‌ها دارن تو شبکه می‌چرخن، دیگه خیلی دیر شده 🙃",
-      "linkUrl": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "source": "Ars Technica",
-      "category": "security",
-      "hashtags": "#امنیت #تکنولوژی",
-      "mediaUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
-      "mediaType": "photo"
-    }
-  ],
-  "lastUpdated": "2026-12-21T04:22:03.069Z"
+  "posts": [],
+  "lastUpdated": "2026-12-21T14:27:46.467Z"
 }
