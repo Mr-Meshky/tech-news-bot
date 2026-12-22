@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "OpenJev",
-      "url": "https://openjev.com/",
-      "source": "Hacker News",
-      "category": "ai",
-      "postedAt": "2026-09-19T20:09:31.258Z"
-    },
-    {
       "title": "AI hallucination of Chinese nuclear components almost led to US military attack",
       "url": "https://arstechnica.com/ai/2026/09/report-us-almost-boarded-chinese-ship-over-hallucinated-ai-arms-report/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-12-22T05:48:16.726Z"
+    },
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "source": "Hacker News",
+      "category": "security",
+      "postedAt": "2026-12-22T13:36:45.421Z"
     }
   ],
-  "lastUpdated": "2026-12-22T05:48:16.728Z"
+  "lastUpdated": "2026-12-22T13:36:45.422Z"
 }
