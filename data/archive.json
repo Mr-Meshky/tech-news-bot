@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Inside ZCode: Silently uploading your Git history to the cloud",
-      "url": "https://blog.ferstar.org/en/posts/zcode-silent-workspace-snapshot-upload/",
-      "source": "Hacker News",
-      "category": "security",
-      "postedAt": "2026-09-20T10:47:15.466Z"
-    },
-    {
       "title": "Android 17 is the first since 3.x to add new APIs without releasing to the AOSP",
       "url": "https://grapheneos.social/@GrapheneOS/117282080803799576",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "The Verge",
       "category": "programming",
       "postedAt": "2026-12-23T01:04:57.037Z"
+    },
+    {
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "source": "The Verge",
+      "category": "security",
+      "postedAt": "2026-12-23T09:38:28.639Z"
     }
   ],
-  "lastUpdated": "2026-12-23T01:04:57.038Z"
+  "lastUpdated": "2026-12-23T09:38:28.641Z"
 }
