@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Researchers used Claude to hack OpenAI",
-      "url": "https://arstechnica.com/ai/2026/09/researchers-used-claude-to-hack-openai/",
-      "source": "Ars Technica",
-      "category": "security",
-      "postedAt": "2026-09-20T03:48:06.957Z"
-    },
-    {
       "title": "Inside ZCode: Silently uploading your Git history to the cloud",
       "url": "https://blog.ferstar.org/en/posts/zcode-silent-workspace-snapshot-upload/",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-12-22T20:41:59.679Z"
+    },
+    {
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "source": "The Verge",
+      "category": "programming",
+      "postedAt": "2026-12-23T01:04:57.037Z"
     }
   ],
-  "lastUpdated": "2026-12-22T20:41:59.680Z"
+  "lastUpdated": "2026-12-23T01:04:57.038Z"
 }
