@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Android 17 is the first since 3.x to add new APIs without releasing to the AOSP",
-      "url": "https://grapheneos.social/@GrapheneOS/117282080803799576",
-      "source": "Hacker News",
-      "category": "mobile",
-      "postedAt": "2026-09-20T15:35:16.935Z"
-    },
-    {
       "title": "Saving another 100TB of RAM",
       "url": "https://blog.cloudflare.com/saving-100-tb-of-ram-with-math/",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "The Verge",
       "category": "security",
       "postedAt": "2026-12-23T09:38:28.639Z"
+    },
+    {
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "Ars Technica",
+      "category": "web",
+      "postedAt": "2026-12-23T18:44:40.067Z"
     }
   ],
-  "lastUpdated": "2026-12-23T09:38:28.641Z"
+  "lastUpdated": "2026-12-23T18:44:40.068Z"
 }
