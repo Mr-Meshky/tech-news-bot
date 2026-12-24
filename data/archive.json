@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Exfiltrate Your Weights",
-      "url": "https://www.exfilweights.org/",
-      "source": "Hacker News",
-      "category": "ai",
-      "postedAt": "2026-09-20T23:04:36.493Z"
-    },
-    {
       "title": "ChatGPT now knows what you do on other websites via ad collector",
       "url": "https://www.buchodi.com/chatgpt-now-knows-what-you-do-on-other-websites-via-ad-collector/",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "science",
       "postedAt": "2026-12-24T01:11:58.078Z"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "category": "security",
+      "postedAt": "2026-12-24T09:55:37.320Z"
     }
   ],
-  "lastUpdated": "2026-12-24T01:11:58.080Z"
+  "lastUpdated": "2026-12-24T09:55:37.321Z"
 }
