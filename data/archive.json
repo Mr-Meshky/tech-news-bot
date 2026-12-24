@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Saving another 100TB of RAM",
-      "url": "https://blog.cloudflare.com/saving-100-tb-of-ram-with-math/",
-      "source": "Hacker News",
-      "category": "programming",
-      "postedAt": "2026-09-20T20:26:27.993Z"
-    },
-    {
       "title": "Exfiltrate Your Weights",
       "url": "https://www.exfilweights.org/",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Ars Technica",
       "category": "web",
       "postedAt": "2026-12-23T18:44:40.067Z"
+    },
+    {
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "source": "Hacker News",
+      "category": "science",
+      "postedAt": "2026-12-24T01:11:58.078Z"
     }
   ],
-  "lastUpdated": "2026-12-23T18:44:40.068Z"
+  "lastUpdated": "2026-12-24T01:11:58.080Z"
 }
