@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Small AI models let drones autonomously identify and attack battlefield targets",
-      "url": "https://arstechnica.com/ai/2026/09/nato-backed-startup-adapts-ai-for-autonomous-drone-recon-and-attack-missions/",
-      "source": "Ars Technica",
-      "category": "ai",
-      "postedAt": "2026-09-21T23:52:56.198Z"
-    },
-    {
       "title": "US government website used Chinese model the FBI called \"malicious\"",
       "url": "https://arstechnica.com/tech-policy/2026/09/us-government-website-used-chinese-model-the-fbi-called-malicious/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "Ars Technica",
       "category": "security",
       "postedAt": "2026-12-25T09:56:48.343Z"
+    },
+    {
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "source": "Ars Technica",
+      "category": "security",
+      "postedAt": "2026-12-25T18:25:03.841Z"
     }
   ],
-  "lastUpdated": "2026-12-25T09:56:48.345Z"
+  "lastUpdated": "2026-12-25T18:25:03.842Z"
 }
