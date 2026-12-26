@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "US government website used Chinese model the FBI called \"malicious\"",
-      "url": "https://arstechnica.com/tech-policy/2026/09/us-government-website-used-chinese-model-the-fbi-called-malicious/",
-      "source": "Ars Technica",
-      "category": "security",
-      "postedAt": "2026-09-22T03:42:21.899Z"
-    },
-    {
       "title": "Trump says it’s time to rebrand AI with a new name — and he’s also creating an AI Force",
       "url": "https://techcrunch.com/2026/09/19/trump-suggests-rebranding-ai-with-a-new-name-says-hes-also-creating-an-ai-force/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Ars Technica",
       "category": "security",
       "postedAt": "2026-12-25T18:25:03.841Z"
+    },
+    {
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-12-26T00:56:56.541Z"
     }
   ],
-  "lastUpdated": "2026-12-25T18:25:03.842Z"
+  "lastUpdated": "2026-12-26T00:56:56.542Z"
 }
