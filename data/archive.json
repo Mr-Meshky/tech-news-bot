@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "TechCrunch Mobility: How do we know when an AV is safe enough?",
-      "url": "https://techcrunch.com/2026/09/20/techcrunch-mobility-how-do-we-know-when-an-av-is-safe-enough/",
-      "source": "TechCrunch",
-      "category": "mobile",
-      "postedAt": "2026-09-22T16:26:31.035Z"
-    },
-    {
       "title": "Qualcomm launches two new smartphone chips with emphasis on AI",
       "url": "https://techcrunch.com/2026/09/22/qualcomm-launches-two-new-smartphone-chips-with-emphasis-on-ai/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "programming",
       "postedAt": "2026-12-26T09:29:15.612Z"
+    },
+    {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-12-26T17:25:20.551Z"
     }
   ],
-  "lastUpdated": "2026-12-26T09:29:15.614Z"
+  "lastUpdated": "2026-12-26T17:25:20.552Z"
 }
