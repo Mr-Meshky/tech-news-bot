@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Qualcomm launches two new smartphone chips with emphasis on AI",
-      "url": "https://techcrunch.com/2026/09/22/qualcomm-launches-two-new-smartphone-chips-with-emphasis-on-ai/",
-      "source": "TechCrunch",
-      "category": "other",
-      "postedAt": "2026-09-22T20:59:58.913Z"
-    },
-    {
       "title": "Score free Pixel Buds 2A when you preorder a Googlebook at Best Buy",
       "url": "https://www.theverge.com/gadgets/998932/googlebook-preorder-pixel-buds-2a-deal-sale",
       "source": "The Verge",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-12-26T17:25:20.551Z"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-12-26T21:28:44.451Z"
     }
   ],
-  "lastUpdated": "2026-12-26T17:25:20.552Z"
+  "lastUpdated": "2026-12-26T21:28:44.452Z"
 }
