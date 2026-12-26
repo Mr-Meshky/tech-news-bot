@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Trump says it’s time to rebrand AI with a new name — and he’s also creating an AI Force",
-      "url": "https://techcrunch.com/2026/09/19/trump-suggests-rebranding-ai-with-a-new-name-says-hes-also-creating-an-ai-force/",
-      "source": "TechCrunch",
-      "category": "ai",
-      "postedAt": "2026-09-22T11:05:58.785Z"
-    },
-    {
       "title": "TechCrunch Mobility: How do we know when an AV is safe enough?",
       "url": "https://techcrunch.com/2026/09/20/techcrunch-mobility-how-do-we-know-when-an-av-is-safe-enough/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-12-26T00:56:56.541Z"
+    },
+    {
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "source": "Hacker News",
+      "category": "programming",
+      "postedAt": "2026-12-26T09:29:15.612Z"
     }
   ],
-  "lastUpdated": "2026-12-26T00:56:56.542Z"
+  "lastUpdated": "2026-12-26T09:29:15.614Z"
 }
