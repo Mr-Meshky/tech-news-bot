@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Lawsuit demands OpenAI pay for new school after ChatGPT used in shooting",
-      "url": "https://arstechnica.com/tech-policy/2026/09/lawsuit-demands-openai-pay-for-new-school-after-chatgpt-used-in-shooting/",
-      "source": "Ars Technica",
-      "category": "other",
-      "postedAt": "2026-09-23T03:41:25.118Z"
-    },
-    {
       "title": "Overreliance on AI contributed to missile strike on Iran school – Pentagon",
       "url": "https://www.bloomberg.com/graphics/2026-iran-school-attack/",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "startup",
       "postedAt": "2026-12-27T04:40:51.258Z"
+    },
+    {
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "source": "Hacker News",
+      "category": "programming",
+      "postedAt": "2026-12-27T12:46:15.311Z"
     }
   ],
-  "lastUpdated": "2026-12-27T04:40:51.260Z"
+  "lastUpdated": "2026-12-27T12:46:15.312Z"
 }
