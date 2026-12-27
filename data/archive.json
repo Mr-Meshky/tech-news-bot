@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Score free Pixel Buds 2A when you preorder a Googlebook at Best Buy",
-      "url": "https://www.theverge.com/gadgets/998932/googlebook-preorder-pixel-buds-2a-deal-sale",
-      "source": "The Verge",
-      "category": "other",
-      "postedAt": "2026-09-22T23:34:01.720Z"
-    },
-    {
       "title": "Lawsuit demands OpenAI pay for new school after ChatGPT used in shooting",
       "url": "https://arstechnica.com/tech-policy/2026/09/lawsuit-demands-openai-pay-for-new-school-after-chatgpt-used-in-shooting/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-12-26T21:28:44.451Z"
+    },
+    {
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "source": "Hacker News",
+      "category": "startup",
+      "postedAt": "2026-12-27T04:40:51.258Z"
     }
   ],
-  "lastUpdated": "2026-12-26T21:28:44.452Z"
+  "lastUpdated": "2026-12-27T04:40:51.260Z"
 }
