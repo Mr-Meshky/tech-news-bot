@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Overreliance on AI contributed to missile strike on Iran school – Pentagon",
-      "url": "https://www.bloomberg.com/graphics/2026-iran-school-attack/",
-      "source": "Hacker News",
-      "category": "other",
-      "postedAt": "2026-09-23T10:55:47.424Z"
-    },
-    {
       "title": "How to Claim Your Cut of Apple’s $250 Million Siri Settlement",
       "url": "https://www.wired.com/story/how-to-claim-your-cut-of-apple-250-million-siri-settlement/",
       "source": "Wired",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "programming",
       "postedAt": "2026-12-27T12:46:15.311Z"
+    },
+    {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "source": "TechCrunch",
+      "category": "security",
+      "postedAt": "2026-12-28T00:40:13.731Z"
     }
   ],
-  "lastUpdated": "2026-12-27T12:46:15.312Z"
+  "lastUpdated": "2026-12-28T00:40:13.733Z"
 }
