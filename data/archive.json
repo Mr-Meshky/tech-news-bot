@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "How to Claim Your Cut of Apple’s $250 Million Siri Settlement",
-      "url": "https://www.wired.com/story/how-to-claim-your-cut-of-apple-250-million-siri-settlement/",
-      "source": "Wired",
-      "category": "other",
-      "postedAt": "2026-09-23T16:16:16.647Z"
-    },
-    {
       "title": "Roundtables: The Deadly Failures of The Virtual Border Wall",
       "url": "https://www.technologyreview.com/2026/09/22/1144890/roundtables-the-deadly-failures-of-the-virtual-border-wall/",
       "source": "MIT Tech Review",
@@ -2099,7 +2092,14 @@
       "source": "TechCrunch",
       "category": "security",
       "postedAt": "2026-12-28T00:40:13.731Z"
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2026-12-28T10:55:58.498Z"
     }
   ],
-  "lastUpdated": "2026-12-28T00:40:13.733Z"
+  "lastUpdated": "2026-12-28T10:55:58.500Z"
 }
