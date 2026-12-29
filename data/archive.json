@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Keet",
-      "url": "https://www.producthunt.com/products/keet-2",
-      "source": "Product Hunt",
-      "category": "other",
-      "postedAt": "2026-09-24T11:15:06.626Z"
-    },
-    {
       "title": "Claude discovers a novel enzyme system with CRISPR-like repeats",
       "url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "The Verge",
       "category": "gadgets",
       "postedAt": "2026-12-29T06:11:35.126Z"
+    },
+    {
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "source": "TechCrunch",
+      "category": "security",
+      "postedAt": "2026-12-29T16:58:36.509Z"
     }
   ],
-  "lastUpdated": "2026-12-29T06:11:35.128Z"
+  "lastUpdated": "2026-12-29T16:58:36.511Z"
 }
