@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Claude discovers a novel enzyme system with CRISPR-like repeats",
-      "url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
-      "source": "Hacker News",
-      "category": "ai",
-      "postedAt": "2026-09-24T16:40:37.249Z"
-    },
-    {
       "title": "There's a new way to break RSA that's faster than anything we've seen before",
       "url": "https://arstechnica.com/security/2026/09/theres-a-new-way-to-break-rsa-thats-faster-than-anything-weve-seen-before/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "TechCrunch",
       "category": "security",
       "postedAt": "2026-12-29T16:58:36.509Z"
+    },
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Hacker News",
+      "category": "security",
+      "postedAt": "2026-12-29T23:11:58.030Z"
     }
   ],
-  "lastUpdated": "2026-12-29T16:58:36.511Z"
+  "lastUpdated": "2026-12-29T23:11:58.031Z"
 }
