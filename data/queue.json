@@ -1,16 +1,6 @@
 {
   "posts": [
     {
-      "body": "سونی چند ماهه داره از دیتاهای شخصی گیمرهای پلی‌استیشن برای آموزش هوش مصنوعی استفاده می‌کنه 🎮\n\nقضیه از این قراره که پلی‌استیشن توی سکوت خبری توی سپتامبر قوانین حریم خصوصی رو عوض کرده، ولی تازه هفته پیش به کاربرا ایمیل زده و خبر داده. تازه راهی هم برای Opt-out یا همون انصراف نذاشته 😐\n\nچه اطلاعاتی داره جمع‌آوری می‌شه:\n• نام کاربری و پسورد\n• ایمیل و آدرس فیزیکی\n• تاریخ تولد و اطلاعات پرداخت\n\nاین وسط مشخص نیست دقیقا چه بلایی سر اطلاعات کاربرا میاد و چطور میشه جلوی این کار رو گرفت. بازی کردن هم دیگه امن نیست Apparently 🤦‍♂️",
-      "linkUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "source": "The Verge",
-      "category": "ai",
-      "hashtags": "#هوش_مصنوعی #تکنولوژی",
-      "mediaUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "mediaType": "photo"
-    },
-    {
       "body": "شرکت آنتروپیک مجبور شد یه قابلیت عجیب رو از نسخه دسکتاپ کلود پاک کنه 😬\n\nماجرا از این قرار بود که یه توسعه‌دهنده چینی متوجه شد اپلیکیشن داره بدون سر و صدا سیستمش رو اسکن می‌کنه و بیش از ۱۵۰ کوئری مختلف از کامپیوترش می‌گیره. ملت هم شاکی شدن و بهش گفتن اسپای‌ور!\n\nآنتروپیک سریع واکنش نشون داد و گفت:\n• این ماجله به اسم امبر فینچ یه تست برای جلوگیری از تقلب بوده\n• روی کمتر از ده درصد اکانت‌ها اجرا شده\n• کاری به چت‌ها و فایل‌های شخصی نداشته\n\nخلاصه بعد از گند بالا اومده کدش رو پاک کردن و عذرخواهی کردن. مشخصه که شرکت‌های هوش مصنوعی گاهی یادشون میره حریم شخصی کاربرا خط قرمزه‌ 😒",
       "linkUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -53,5 +43,5 @@
       "hashtags": "#علم #تکنولوژی"
     }
   ],
-  "lastUpdated": "2026-12-30T05:17:43.817Z"
+  "lastUpdated": "2026-12-30T13:46:12.087Z"
 }

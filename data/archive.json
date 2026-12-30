@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Linux support is coming to Snapdragon X2 Series",
-      "url": "https://www.qualcomm.com/news/onq/2026/09/snapdragon-summit-agentic-ai-pcs-linux",
-      "source": "Hacker News",
-      "category": "programming",
-      "postedAt": "2026-09-25T03:49:20.079Z"
-    },
-    {
       "title": "Australia to investigate if OpenAI hack of government health website broke the law",
       "url": "https://techcrunch.com/2026/09/24/australia-to-investigate-if-openai-hack-of-government-health-website-broke-the-law/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2026-12-30T05:17:43.762Z"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "category": "ai",
+      "postedAt": "2026-12-30T13:46:12.085Z"
     }
   ],
-  "lastUpdated": "2026-12-30T05:17:43.763Z"
+  "lastUpdated": "2026-12-30T13:46:12.087Z"
 }
