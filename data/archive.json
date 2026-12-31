@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Owners mourn spoiled food after firmware update bricks Samsung smart fridges",
-      "url": "https://arstechnica.com/gadgets/2026/09/owners-mourn-spoiled-food-after-firmware-update-bricks-samsung-smart-fridges/",
-      "source": "Ars Technica",
-      "category": "gadgets",
-      "postedAt": "2026-09-26T03:55:26.076Z"
-    },
-    {
       "title": "Meta takes down a critical video about meta AI Glasses after filming at Meta",
       "url": "https://www.reddit.com/r/facebook/comments/1wotwrk/meta_takes_down_a_critical_video_about_meta_ai/",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "programming",
       "postedAt": "2026-12-31T13:58:37.941Z"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "category": "security",
+      "postedAt": "2026-12-31T21:13:49.419Z"
     }
   ],
-  "lastUpdated": "2026-12-31T13:58:37.943Z"
+  "lastUpdated": "2026-12-31T21:13:49.420Z"
 }
