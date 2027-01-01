@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Revealing the details of how OpenAI agents hacked Hugging Face",
-      "url": "https://swarmtraces.org/",
-      "source": "Hacker News",
-      "category": "security",
-      "postedAt": "2026-09-26T15:58:09.323Z"
-    },
-    {
       "title": "Ollaya – Ollama for open-source, Jev-style decision models",
       "url": "https://ollaya.dev/",
       "source": "Hacker News",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "science",
       "postedAt": "2027-01-01T05:42:30.604Z"
+    },
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "Hacker News",
+      "category": "ai",
+      "postedAt": "2027-01-01T14:38:26.568Z"
     }
   ],
-  "lastUpdated": "2027-01-01T05:42:30.605Z"
+  "lastUpdated": "2027-01-01T14:38:26.569Z"
 }
