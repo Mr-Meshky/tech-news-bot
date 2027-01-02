@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Jury finds Facebook liable for deceiving users in Cambridge Analytica case",
-      "url": "https://www.cbsnews.com/news/facebook-liable-deceiving-users-cambridge-analytica/",
-      "source": "Hacker News",
-      "category": "security",
-      "postedAt": "2026-09-27T04:05:22.931Z"
-    },
-    {
       "title": "At Meta Connect, the company’s smart glasses were everywhere",
       "url": "https://techcrunch.com/2026/09/25/at-meta-connect-the-companys-smart-glasses-were-everywhere/",
       "source": "TechCrunch",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "ai",
       "postedAt": "2027-01-02T05:07:28.053Z"
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "source": "Hacker News",
+      "category": "web",
+      "postedAt": "2027-01-02T13:09:37.509Z"
     }
   ],
-  "lastUpdated": "2027-01-02T05:07:28.055Z"
+  "lastUpdated": "2027-01-02T13:09:37.510Z"
 }
