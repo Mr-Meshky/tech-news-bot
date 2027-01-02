@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "At Meta Connect, the company’s smart glasses were everywhere",
-      "url": "https://techcrunch.com/2026/09/25/at-meta-connect-the-companys-smart-glasses-were-everywhere/",
-      "source": "TechCrunch",
-      "category": "gadgets",
-      "postedAt": "2026-09-27T11:33:25.065Z"
-    },
-    {
       "title": "AI was supposed to hit new grads hard. So far, unemployment data says otherwise.",
       "url": "https://arstechnica.com/ai/2026/09/ai-was-supposed-to-hit-new-grads-hard-so-far-unemployment-data-says-otherwise/",
       "source": "Ars Technica",
@@ -2099,7 +2092,14 @@
       "source": "Hacker News",
       "category": "web",
       "postedAt": "2027-01-02T13:09:37.509Z"
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "source": "Hacker News",
+      "category": "security",
+      "postedAt": "2027-01-02T19:53:35.568Z"
     }
   ],
-  "lastUpdated": "2027-01-02T13:09:37.510Z"
+  "lastUpdated": "2027-01-02T19:53:35.569Z"
 }
